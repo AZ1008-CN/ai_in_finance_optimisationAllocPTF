@@ -1,0 +1,4 @@
+,Moyenne historique,Régression linéaire,Ridge,Random Forest,Combinaison
+Obligations,1.0,0.183,0.633,0.869,0.656
+Or,1.0,0.034,0.559,1.0,0.327
+SP500,1.0,0.0,0.0,0.0,0.0

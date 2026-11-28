@@ -1,0 +1,21 @@
+Modèle,Période,SP500,Obligations,Or,Cash
+Moyenne historique,2015-2019,80.0,20.0,0.0,0.0
+Moyenne historique,2020-2022,80.0,20.0,0.0,0.0
+Moyenne historique,2023-2026,80.0,20.0,0.0,0.0
+Moyenne historique,Total,80.0,20.0,0.0,0.0
+Régression linéaire,2015-2019,79.8,20.2,0.0,0.0
+Régression linéaire,2020-2022,79.9,20.1,0.0,0.0
+Régression linéaire,2023-2026,80.0,16.2,3.6,0.2
+Régression linéaire,Total,79.9,18.9,1.2,0.1
+Ridge,2015-2019,79.8,20.2,0.0,0.0
+Ridge,2020-2022,78.8,21.2,0.0,0.0
+Ridge,2023-2026,80.0,16.0,3.8,0.2
+Ridge,Total,79.6,19.1,1.2,0.1
+Random Forest,2015-2019,76.5,16.1,7.4,0.0
+Random Forest,2020-2022,76.9,14.3,8.8,0.0
+Random Forest,2023-2026,76.0,10.0,14.0,0.0
+Random Forest,Total,76.5,13.7,9.9,0.0
+Combinaison,2015-2019,79.8,19.9,0.3,0.0
+Combinaison,2020-2022,78.8,20.5,0.7,0.0
+Combinaison,2023-2026,80.0,13.9,5.9,0.2
+Combinaison,Total,79.6,18.1,2.2,0.1

@@ -1,0 +1,6 @@
+,Capital final ($),Écart relatif vs moyenne historique (%)
+Moyenne historique,3.461,0.0
+Régression linéaire,3.495,0.982
+Ridge,3.365,-2.766
+Random Forest,3.626,4.774
+Combinaison,3.477,0.45

@@ -1,0 +1,13 @@
+Méthode,Vol cible,Vol réalisée,Écart à la cible (points)
+Échantillon 5 ans,0.05,0.0576,0.7569
+Échantillon 5 ans,0.08,0.0852,0.5182
+Échantillon 5 ans,0.11,0.0995,1.0471
+Échantillon 5 ans,0.15,0.1084,4.1583
+EWMA,0.05,0.0588,0.881
+EWMA,0.08,0.0788,0.1242
+EWMA,0.11,0.0894,2.057
+EWMA,0.15,0.1041,4.595
+Ledoit-Wolf,0.05,0.0552,0.5189
+Ledoit-Wolf,0.08,0.0838,0.379
+Ledoit-Wolf,0.11,0.1007,0.9325
+Ledoit-Wolf,0.15,0.1084,4.1583

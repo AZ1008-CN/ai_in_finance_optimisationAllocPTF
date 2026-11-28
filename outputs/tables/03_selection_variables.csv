@@ -1,0 +1,20 @@
+Variable,ADF p,KPSS p,Stationnaire,Utilisée sous forme,Gardée
+SP500_mom1,0.0,0.1,oui,niveau,oui
+SP500_mom3,0.007,0.1,oui,niveau,oui
+SP500_mom12,0.022,0.1,oui,niveau,oui
+SP500_vol12,0.153,0.1,non,écart à sa moyenne 12 mois,oui
+Obligations_mom1,0.0,0.1,oui,niveau,oui
+Obligations_mom3,0.0,0.1,oui,niveau,oui
+Obligations_mom12,0.002,0.1,oui,niveau,oui
+Obligations_vol12,0.026,0.01,non,écart à sa moyenne 12 mois,oui
+Or_mom1,0.0,0.1,oui,niveau,oui
+Or_mom3,0.0,0.1,oui,niveau,oui
+Or_mom12,0.0,0.1,oui,niveau,oui
+Or_vol12,0.0,0.01,non,écart à sa moyenne 12 mois,oui
+Rdt_dividendes,0.444,0.01,non,écart à sa moyenne 12 mois,oui
+Rdt_benefices,0.243,0.01,non,écart à sa moyenne 12 mois,oui
+Pente,0.008,0.1,oui,niveau,oui
+Spread_credit,0.417,0.01,non,écart à sa moyenne 12 mois,oui
+Inflation,0.003,0.01,non,écart à sa moyenne 12 mois,oui
+Taux_reel,0.109,0.021,non,écart à sa moyenne 12 mois,oui
+Vol_realisee,0.003,0.1,oui,niveau,oui

@@ -1,0 +1,34 @@
+Actif,Modèle,Réglage,R2 validation (%)
+SP500,Régression linéaire,{},-16.22
+SP500,Ridge,{'alpha': 1},-15.91
+SP500,Ridge,{'alpha': 10},-13.46
+SP500,Ridge,{'alpha': 100},-6.66
+SP500,Ridge,{'alpha': 1000},-3.31
+SP500,Ridge,{'alpha': 10000},-0.76
+SP500,Random Forest,"{'max_depth': 2, 'min_samples_leaf': 10}",-9.11
+SP500,Random Forest,"{'max_depth': 2, 'min_samples_leaf': 30}",-9.59
+SP500,Random Forest,"{'max_depth': 3, 'min_samples_leaf': 10}",-11.31
+SP500,Random Forest,"{'max_depth': 3, 'min_samples_leaf': 30}",-11.56
+SP500,Combinaison,moyenne des 3,-5.98
+Obligations,Régression linéaire,{},-12.66
+Obligations,Ridge,{'alpha': 1},-12.44
+Obligations,Ridge,{'alpha': 10},-10.91
+Obligations,Ridge,{'alpha': 100},-4.64
+Obligations,Ridge,{'alpha': 1000},0.6
+Obligations,Ridge,{'alpha': 10000},0.33
+Obligations,Random Forest,"{'max_depth': 2, 'min_samples_leaf': 10}",-0.92
+Obligations,Random Forest,"{'max_depth': 2, 'min_samples_leaf': 30}",2.81
+Obligations,Random Forest,"{'max_depth': 3, 'min_samples_leaf': 10}",0.29
+Obligations,Random Forest,"{'max_depth': 3, 'min_samples_leaf': 30}",3.22
+Obligations,Combinaison,moyenne des 3,1.41
+Or,Régression linéaire,{},-12.53
+Or,Ridge,{'alpha': 1},-12.22
+Or,Ridge,{'alpha': 10},-10.14
+Or,Ridge,{'alpha': 100},-3.36
+Or,Ridge,{'alpha': 1000},0.07
+Or,Ridge,{'alpha': 10000},0.03
+Or,Random Forest,"{'max_depth': 2, 'min_samples_leaf': 10}",1.53
+Or,Random Forest,"{'max_depth': 2, 'min_samples_leaf': 30}",1.86
+Or,Random Forest,"{'max_depth': 3, 'min_samples_leaf': 10}",1.71
+Or,Random Forest,"{'max_depth': 3, 'min_samples_leaf': 30}",2.3
+Or,Combinaison,moyenne des 3,-0.96

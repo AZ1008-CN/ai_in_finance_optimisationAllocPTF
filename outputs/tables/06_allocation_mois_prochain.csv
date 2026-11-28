@@ -1,0 +1,26 @@
+,SP500,Obligations,Or,Cash
+Moyenne historique - vol 5% (repli),20.0,46.6,8.4,25.0
+Moyenne historique - vol 8%,41.6,31.4,2.0,25.0
+Moyenne historique - vol 11%,65.5,25.7,0.0,8.8
+Moyenne historique - vol 15%,80.0,20.0,0.0,0.0
+Moyenne historique - vol sans contrainte,80.0,20.0,0.0,0.0
+Régression linéaire - vol 5% (repli),20.0,46.6,8.4,25.0
+Régression linéaire - vol 8%,40.6,35.2,0.0,24.3
+Régression linéaire - vol 11%,60.3,39.7,0.0,0.0
+Régression linéaire - vol 15%,80.0,20.0,0.0,0.0
+Régression linéaire - vol sans contrainte,80.0,20.0,0.0,0.0
+Ridge - vol 5% (repli),20.0,46.6,8.4,25.0
+Ridge - vol 8%,42.2,25.6,7.2,25.0
+Ridge - vol 11%,62.9,25.8,9.0,2.3
+Ridge - vol 15%,80.0,20.0,0.0,0.0
+Ridge - vol sans contrainte,80.0,20.0,0.0,0.0
+Random Forest - vol 5% (repli),20.0,46.6,8.4,25.0
+Random Forest - vol 8%,42.2,25.5,7.3,25.0
+Random Forest - vol 11%,70.3,10.0,0.0,19.7
+Random Forest - vol 15%,80.0,19.2,0.8,0.0
+Random Forest - vol sans contrainte,80.0,19.2,0.8,0.0
+Combinaison - vol 5% (repli),20.0,46.6,8.4,25.0
+Combinaison - vol 8%,41.8,30.3,2.9,25.0
+Combinaison - vol 11%,65.7,24.5,1.0,8.8
+Combinaison - vol 15%,80.0,20.0,0.0,0.0
+Combinaison - vol sans contrainte,80.0,20.0,0.0,0.0

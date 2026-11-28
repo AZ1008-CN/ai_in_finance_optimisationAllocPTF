@@ -1,0 +1,10 @@
+Actif,Modèle,Réglage
+SP500,Régression linéaire,{}
+SP500,Ridge,{'alpha': 10000}
+SP500,Random Forest,"{'max_depth': 2, 'min_samples_leaf': 10}"
+Obligations,Régression linéaire,{}
+Obligations,Ridge,{'alpha': 1000}
+Obligations,Random Forest,"{'max_depth': 3, 'min_samples_leaf': 30}"
+Or,Régression linéaire,{}
+Or,Ridge,{'alpha': 1000}
+Or,Random Forest,"{'max_depth': 3, 'min_samples_leaf': 30}"

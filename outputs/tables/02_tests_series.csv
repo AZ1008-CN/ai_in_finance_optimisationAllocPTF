@@ -1,0 +1,11 @@
+Série,ADF p,KPSS p,"Ljung-Box p (rendements, 6 mois)","Ljung-Box p (rendements², 6 mois)",ARCH p (6 mois),Stationnaire ?
+Rendement SP500,0.0,0.1,0.221,0.8533,0.8649,oui
+Rendement Obligations,0.0,0.1,0.2471,0.003,0.0008,oui
+Rendement Or,0.0,0.1,0.0001,0.0114,0.0966,oui
+Niveau Taux10,0.6603,0.01,,,,non
+Niveau Pente,0.0781,0.1,,,,non
+Niveau Spread_credit,0.5861,0.01,,,,non
+Niveau Inflation,0.0002,0.01,,,,non
+Niveau Rdt_dividendes,0.4604,0.01,,,,non
+Niveau Rdt_benefices,0.1864,0.01,,,,non
+Niveau Vol_realisee,0.0016,0.0883,,,,oui

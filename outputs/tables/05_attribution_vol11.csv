@@ -1,0 +1,7 @@
+,Contribution (pts/an),Contribution (pts/an),Contribution (pts/an),Contribution (pts/an),Contribution (pts/an),Écart vs moyenne historique (pts/an),Écart vs moyenne historique (pts/an),Écart vs moyenne historique (pts/an),Écart vs moyenne historique (pts/an),Écart vs moyenne historique (pts/an)
+,SP500,Obligations,Or,Cash,Total brut,SP500,Obligations,Or,Cash,Total brut
+Moyenne historique,9.6,0.24,0.0,0.02,9.86,0.0,0.0,0.0,0.0,0.0
+Régression linéaire,9.75,0.18,0.09,0.12,10.13,0.15,-0.07,0.09,0.11,0.27
+Ridge,9.26,0.16,0.22,0.1,9.74,-0.34,-0.08,0.22,0.08,-0.12
+Random Forest,8.83,0.04,2.5,0.1,11.46,-0.77,-0.21,2.5,0.08,1.6
+Combinaison,9.29,0.1,0.5,0.12,10.02,-0.31,-0.15,0.5,0.11,0.16

@@ -1,0 +1,61 @@
+Modèle,Ensemble,Actif,Version,Obs.,Début,Fin,MAE (pb),RMSE (pb),Biais (pb),R² oos (%)
+Moyenne historique,Validation,SP500,Brute,120,01/2005,12/2014,314.2,424.0,-3.44,0.0
+Régression linéaire,Validation,SP500,Brute,120,01/2005,12/2014,332.59,457.09,-22.99,-16.22
+Ridge,Validation,SP500,Brute,120,01/2005,12/2014,315.08,425.59,-3.17,-0.76
+Random Forest,Validation,SP500,Brute,120,01/2005,12/2014,328.52,442.89,-17.56,-9.11
+Combinaison,Validation,SP500,Brute,120,01/2005,12/2014,323.48,436.49,-14.57,-5.98
+Moyenne historique,Validation,SP500,Ajustée (optimiseur),120,01/2005,12/2014,314.2,424.0,-3.44,0.0
+Régression linéaire,Validation,SP500,Ajustée (optimiseur),120,01/2005,12/2014,314.2,424.0,-3.44,0.0
+Ridge,Validation,SP500,Ajustée (optimiseur),120,01/2005,12/2014,314.2,424.0,-3.44,0.0
+Random Forest,Validation,SP500,Ajustée (optimiseur),120,01/2005,12/2014,314.2,424.0,-3.44,0.0
+Combinaison,Validation,SP500,Ajustée (optimiseur),120,01/2005,12/2014,314.2,424.0,-3.44,0.0
+Moyenne historique,Validation,Obligations,Brute,120,01/2005,12/2014,166.23,218.19,3.77,0.0
+Régression linéaire,Validation,Obligations,Brute,120,01/2005,12/2014,176.35,231.59,-37.91,-12.66
+Ridge,Validation,Obligations,Brute,120,01/2005,12/2014,166.04,217.53,5.35,0.6
+Random Forest,Validation,Obligations,Brute,120,01/2005,12/2014,162.9,214.65,-0.92,3.22
+Combinaison,Validation,Obligations,Brute,120,01/2005,12/2014,165.55,216.65,-11.16,1.41
+Moyenne historique,Validation,Obligations,Ajustée (optimiseur),120,01/2005,12/2014,166.23,218.19,3.77,0.0
+Régression linéaire,Validation,Obligations,Ajustée (optimiseur),120,01/2005,12/2014,165.8,217.33,-3.54,0.78
+Ridge,Validation,Obligations,Ajustée (optimiseur),120,01/2005,12/2014,165.89,217.19,4.77,0.91
+Random Forest,Validation,Obligations,Ajustée (optimiseur),120,01/2005,12/2014,162.47,213.79,2.42,3.99
+Combinaison,Validation,Obligations,Ajustée (optimiseur),120,01/2005,12/2014,164.64,215.91,-4.01,2.07
+Moyenne historique,Validation,Or,Brute,120,01/2005,12/2014,451.88,569.19,-105.16,0.0
+Régression linéaire,Validation,Or,Brute,120,01/2005,12/2014,454.67,603.78,-98.29,-12.53
+Ridge,Validation,Or,Brute,120,01/2005,12/2014,450.36,568.99,-101.96,0.07
+Random Forest,Validation,Or,Brute,120,01/2005,12/2014,445.42,562.6,-98.0,2.3
+Combinaison,Validation,Or,Brute,120,01/2005,12/2014,447.84,571.91,-99.42,-0.96
+Moyenne historique,Validation,Or,Ajustée (optimiseur),120,01/2005,12/2014,448.32,563.76,-87.02,1.9
+Régression linéaire,Validation,Or,Ajustée (optimiseur),120,01/2005,12/2014,448.42,563.89,-86.59,1.85
+Ridge,Validation,Or,Ajustée (optimiseur),120,01/2005,12/2014,447.45,563.1,-81.44,2.13
+Random Forest,Validation,Or,Ajustée (optimiseur),120,01/2005,12/2014,446.09,562.38,-62.98,2.38
+Combinaison,Validation,Or,Ajustée (optimiseur),120,01/2005,12/2014,446.38,562.14,-79.3,2.46
+Moyenne historique,Test,SP500,Brute,142,01/2015,10/2026,329.54,429.88,-33.1,0.0
+Régression linéaire,Test,SP500,Brute,142,01/2015,10/2026,344.88,448.07,-40.18,-8.64
+Ridge,Test,SP500,Brute,142,01/2015,10/2026,330.0,430.26,-34.84,-0.18
+Random Forest,Test,SP500,Brute,142,01/2015,10/2026,336.45,437.44,-39.22,-3.55
+Combinaison,Test,SP500,Brute,142,01/2015,10/2026,334.67,435.59,-38.08,-2.68
+Moyenne historique,Test,SP500,Ajustée (optimiseur),142,01/2015,10/2026,329.54,429.88,-33.1,0.0
+Régression linéaire,Test,SP500,Ajustée (optimiseur),142,01/2015,10/2026,329.54,429.88,-33.1,0.0
+Ridge,Test,SP500,Ajustée (optimiseur),142,01/2015,10/2026,329.54,429.88,-33.1,0.0
+Random Forest,Test,SP500,Ajustée (optimiseur),142,01/2015,10/2026,329.54,429.88,-33.1,0.0
+Combinaison,Test,SP500,Ajustée (optimiseur),142,01/2015,10/2026,329.54,429.88,-33.1,0.0
+Moyenne historique,Test,Obligations,Brute,142,01/2015,10/2026,162.52,208.7,40.55,0.0
+Régression linéaire,Test,Obligations,Brute,142,01/2015,10/2026,161.91,210.94,-14.98,-2.16
+Ridge,Test,Obligations,Brute,142,01/2015,10/2026,160.27,206.51,25.3,2.09
+Random Forest,Test,Obligations,Brute,142,01/2015,10/2026,158.94,208.06,20.92,0.62
+Combinaison,Test,Obligations,Brute,142,01/2015,10/2026,158.64,206.65,10.41,1.96
+Moyenne historique,Test,Obligations,Ajustée (optimiseur),142,01/2015,10/2026,162.52,208.7,40.55,0.0
+Régression linéaire,Test,Obligations,Ajustée (optimiseur),142,01/2015,10/2026,160.3,206.76,30.66,1.85
+Ridge,Test,Obligations,Ajustée (optimiseur),142,01/2015,10/2026,160.75,207.2,31.59,1.44
+Random Forest,Test,Obligations,Ajustée (optimiseur),142,01/2015,10/2026,159.41,207.74,27.07,0.92
+Combinaison,Test,Obligations,Ajustée (optimiseur),142,01/2015,10/2026,159.42,206.94,25.87,1.68
+Moyenne historique,Test,Or,Brute,142,01/2015,10/2026,348.38,444.51,-75.82,0.0
+Régression linéaire,Test,Or,Brute,142,01/2015,10/2026,359.74,455.28,-81.51,-4.91
+Ridge,Test,Or,Brute,142,01/2015,10/2026,350.22,446.24,-79.36,-0.78
+Random Forest,Test,Or,Brute,142,01/2015,10/2026,351.46,445.58,-53.22,-0.48
+Combinaison,Test,Or,Brute,142,01/2015,10/2026,352.45,447.09,-71.36,-1.17
+Moyenne historique,Test,Or,Ajustée (optimiseur),142,01/2015,10/2026,348.2,444.13,-73.27,0.17
+Régression linéaire,Test,Or,Ajustée (optimiseur),142,01/2015,10/2026,348.36,444.23,-72.94,0.13
+Ridge,Test,Or,Ajustée (optimiseur),142,01/2015,10/2026,348.39,444.09,-69.47,0.19
+Random Forest,Test,Or,Ajustée (optimiseur),142,01/2015,10/2026,347.06,441.34,-43.48,1.42
+Combinaison,Test,Or,Ajustée (optimiseur),142,01/2015,10/2026,348.37,444.03,-68.47,0.22

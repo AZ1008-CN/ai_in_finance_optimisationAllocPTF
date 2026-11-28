@@ -1,0 +1,21 @@
+Élément,Valeur
+Fréquence effective,"mensuelle (fin de mois), 12 périodes par an"
+Cible prédite,prime de risque du mois suivant = rendement simple de l'actif - T-bill 3 mois
+Actifs risqués,"SP500, Obligations, Or (+ Cash, rendement connu d'avance)"
+Variables,"19 variables, toutes décalées d'un mois (connues à la décision)"
+Modèles,"Moyenne historique, Régression linéaire, Ridge, Random Forest, Combinaison"
+Apprentissage initial,01/1981 - 12/2004 (288 mois)
+Validation,"01/2005 - 12/2014 (120 mois), walk-forward annuel : 10 fenêtres"
+Test final,"01/2015 - 10/2026 (142 mois), réentraînement annuel, réglages figés"
+Choisi sur la validation,"hyperparamètres, coefficient k, méthode de covariance"
+Appris sur le train seulement,"stationnarisation, retrait des doublons, standardisation"
+Combinaison,moyenne simple des 3 modèles ML (aucun poids estimé)
+Volatilités cibles,"5%, 8%, 11%, 15%, sans contrainte"
+Covariance,"Ledoit-Wolf, 60 mois passés"
+Frais,"0.10% du montant échangé, payés sur l'écart avec les poids dérivés"
+Optimiseur,"max w.(cash + prime prévue ajustée) - frais, sous w'Σw <= cible², mandat"
+Cible = rendement de l'actif - cash (écart max),0.0e+00
+Colonne « Réel » des prévisions = cible (écart max),1.4e-17
+Estimé du backtest = poids x (cash + prime ajustée) (écart max),1.7e-18
+Rotation = |poids décidés - poids dérivés| (écart max),0.0e+00
+"Réel = poids x rendements - 0,10 % x rotation (écart max)",1.4e-17

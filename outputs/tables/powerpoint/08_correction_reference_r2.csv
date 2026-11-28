@@ -1,0 +1,16 @@
+Actif,Modèle,"R² ajusté, réf. brute (%)","R² ajusté, réf. tronquée (04) (%)"
+SP500,Moyenne historique,0.0,0.0
+SP500,Régression linéaire,0.0,0.0
+SP500,Ridge,0.0,0.0
+SP500,Random Forest,0.0,0.0
+SP500,Combinaison,0.0,0.0
+Obligations,Moyenne historique,0.0,0.0
+Obligations,Régression linéaire,1.85,1.85
+Obligations,Ridge,1.44,1.44
+Obligations,Random Forest,0.92,0.92
+Obligations,Combinaison,1.68,1.68
+Or,Moyenne historique,0.17,0.0
+Or,Régression linéaire,0.13,-0.05
+Or,Ridge,0.19,0.02
+Or,Random Forest,1.42,1.25
+Or,Combinaison,0.22,0.05

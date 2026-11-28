@@ -1,0 +1,121 @@
+Actif,Fenêtre,Modèle,Amélioration RMSE (%)
+SP500,2005,Régression linéaire,-1.84
+SP500,2005,Ridge,0.38
+SP500,2005,Random Forest,-4.85
+SP500,2005,Combinaison,-0.6
+SP500,2006,Régression linéaire,5.45
+SP500,2006,Ridge,-0.13
+SP500,2006,Random Forest,-4.19
+SP500,2006,Combinaison,1.75
+SP500,2007,Régression linéaire,8.91
+SP500,2007,Ridge,-0.05
+SP500,2007,Random Forest,-2.99
+SP500,2007,Combinaison,2.44
+SP500,2008,Régression linéaire,3.21
+SP500,2008,Ridge,-0.89
+SP500,2008,Random Forest,-6.74
+SP500,2008,Combinaison,-1.21
+SP500,2009,Régression linéaire,-38.96
+SP500,2009,Ridge,-0.42
+SP500,2009,Random Forest,-7.99
+SP500,2009,Combinaison,-13.95
+SP500,2010,Régression linéaire,4.76
+SP500,2010,Ridge,0.19
+SP500,2010,Random Forest,1.5
+SP500,2010,Combinaison,2.66
+SP500,2011,Régression linéaire,7.85
+SP500,2011,Ridge,-0.03
+SP500,2011,Random Forest,-1.54
+SP500,2011,Combinaison,2.68
+SP500,2012,Régression linéaire,9.28
+SP500,2012,Ridge,0.3
+SP500,2012,Random Forest,1.18
+SP500,2012,Combinaison,4.63
+SP500,2013,Régression linéaire,-12.98
+SP500,2013,Ridge,-1.4
+SP500,2013,Random Forest,-9.81
+SP500,2013,Combinaison,-6.75
+SP500,2014,Régression linéaire,-3.26
+SP500,2014,Ridge,-0.14
+SP500,2014,Random Forest,1.56
+SP500,2014,Combinaison,2.24
+Obligations,2005,Régression linéaire,-3.41
+Obligations,2005,Ridge,-1.18
+Obligations,2005,Random Forest,-1.53
+Obligations,2005,Combinaison,-1.11
+Obligations,2006,Régression linéaire,-39.18
+Obligations,2006,Ridge,1.36
+Obligations,2006,Random Forest,5.37
+Obligations,2006,Combinaison,-0.28
+Obligations,2007,Régression linéaire,-16.08
+Obligations,2007,Ridge,0.28
+Obligations,2007,Random Forest,-5.99
+Obligations,2007,Combinaison,-5.48
+Obligations,2008,Régression linéaire,10.47
+Obligations,2008,Ridge,7.95
+Obligations,2008,Random Forest,5.85
+Obligations,2008,Combinaison,8.54
+Obligations,2009,Régression linéaire,-26.2
+Obligations,2009,Ridge,-13.41
+Obligations,2009,Random Forest,-5.7
+Obligations,2009,Combinaison,-11.04
+Obligations,2010,Régression linéaire,-5.8
+Obligations,2010,Ridge,0.89
+Obligations,2010,Random Forest,4.71
+Obligations,2010,Combinaison,1.23
+Obligations,2011,Régression linéaire,-0.69
+Obligations,2011,Ridge,3.81
+Obligations,2011,Random Forest,8.71
+Obligations,2011,Combinaison,5.18
+Obligations,2012,Régression linéaire,-1.8
+Obligations,2012,Ridge,-0.36
+Obligations,2012,Random Forest,-3.96
+Obligations,2012,Combinaison,-0.92
+Obligations,2013,Régression linéaire,9.86
+Obligations,2013,Ridge,4.83
+Obligations,2013,Random Forest,12.48
+Obligations,2013,Combinaison,10.09
+Obligations,2014,Régression linéaire,-14.18
+Obligations,2014,Ridge,-3.78
+Obligations,2014,Random Forest,-18.81
+Obligations,2014,Combinaison,-11.5
+Or,2005,Régression linéaire,-13.66
+Or,2005,Ridge,-1.76
+Or,2005,Random Forest,-1.45
+Or,2005,Combinaison,-5.15
+Or,2006,Régression linéaire,-9.53
+Or,2006,Ridge,-0.36
+Or,2006,Random Forest,3.05
+Or,2006,Combinaison,-1.6
+Or,2007,Régression linéaire,-19.44
+Or,2007,Ridge,-1.27
+Or,2007,Random Forest,-1.14
+Or,2007,Combinaison,-6.48
+Or,2008,Régression linéaire,0.02
+Or,2008,Ridge,1.04
+Or,2008,Random Forest,-0.66
+Or,2008,Combinaison,1.77
+Or,2009,Régression linéaire,-29.57
+Or,2009,Ridge,-1.42
+Or,2009,Random Forest,1.51
+Or,2009,Combinaison,-7.17
+Or,2010,Régression linéaire,11.38
+Or,2010,Ridge,-2.94
+Or,2010,Random Forest,1.51
+Or,2010,Combinaison,3.79
+Or,2011,Régression linéaire,-2.73
+Or,2011,Ridge,-0.53
+Or,2011,Random Forest,1.62
+Or,2011,Combinaison,-0.33
+Or,2012,Régression linéaire,0.45
+Or,2012,Ridge,1.26
+Or,2012,Random Forest,-0.07
+Or,2012,Combinaison,1.39
+Or,2013,Régression linéaire,5.83
+Or,2013,Ridge,2.5
+Or,2013,Random Forest,7.41
+Or,2013,Combinaison,5.49
+Or,2014,Régression linéaire,5.47
+Or,2014,Ridge,0.97
+Or,2014,Random Forest,-2.81
+Or,2014,Combinaison,1.57
