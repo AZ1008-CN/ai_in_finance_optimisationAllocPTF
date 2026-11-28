@@ -7,7 +7,7 @@
 - **Project Title:** Allocation de portefeuille multi-actifs par prévision des rendements (Machine Learning vs Markowitz classique)
 - **Group Name:** [Nom du groupe]
 - **Group Members:**
-  - Student 1 – [Nom 1]
+  - Student 1 – [Claude]
   - Student 2 – [Nom 2]
   - Student 3 – [Nom 3]
   - Student 4 – [Nom 4]
