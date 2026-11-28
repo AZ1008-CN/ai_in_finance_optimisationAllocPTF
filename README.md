@@ -7,13 +7,13 @@
 - **Project Title:** Allocation de portefeuille multi-actifs par prévision des rendements (Machine Learning vs Markowitz classique)
 - **Group Name:** [Nom du groupe]
 - **Group Members:**
-  - Student 1 – [Alex Zhang]
-  - Student 2 – [Evan Simon-Oliu]
-  - Student 3 – [Ilyes Daoudi]
-  - Student 4 – [Kamil Tagharbit]
+  - Student 1 – Alex Zhang
+  - Student 2 – Evan Simon-Oliu
+  - Student 3 – Ilyes Daoudi
+  - Student 4 – Kamil Tagharbit
 - **Course Name:** AI In Finance (Introduction to Machine Learning)
 - **Instructor:** Nicolas De Roux & Mohamed EL FAKIR
-- **Submission Date:** [06/12/2026]
+- **Submission Date:** 06/12/2026
 
 ---
 
