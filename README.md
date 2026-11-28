@@ -208,7 +208,6 @@ ai_in_finance_project/
 │
 └── docs/
     ├── presentation/               présentation (10 slides, PowerPoint)
-    ├── oral/                       script de l'oral (PDF)
     └── data/                       toutes les données dans un fichier Excel
 ```
 
