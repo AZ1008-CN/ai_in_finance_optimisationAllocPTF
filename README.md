@@ -5,7 +5,6 @@
 # 1. Project Information
 
 - **Project Title:** Allocation de portefeuille multi-actifs par prévision des rendements (Machine Learning vs Markowitz classique)
-- **Group Name:** [Nom du groupe]
 - **Group Members:**
   - Alex Zhang
   - Evan Simon-Oliu
