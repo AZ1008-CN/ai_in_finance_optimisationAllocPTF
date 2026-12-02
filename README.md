@@ -10,7 +10,7 @@
   - Evan Simon-Oliu
   - Ilyes Daoudi
   - Kamil Tagharbit
-- **Course Name:** AI In Finance (Introduction to Machine Learning)
+- **Course Name:** Introduction to Machine Learning
 - **Instructor:** Nicolas De Roux & Mohamed EL FAKIR
 - **Submission Date:** 06/12/2026
 
